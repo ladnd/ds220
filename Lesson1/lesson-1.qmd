@@ -78,13 +78,15 @@ the evaluation.
 Briefly introduce the levels and open the course letter for grading details. Level summaries are based on the Medal Descriptions in the Lesson 22 NTI.
 :::
 
-## GenAI in DS220
+## GenAI in DS220 {.smaller}
 
 - **Understand the tool.** Language models generate text by predicting the next token. Verify claims against the source and test any R code you use.
 - **Use it to learn.** Bring your own explanation or plan. Ask for reading feedback, practice questions, or help interpreting R output.
 - **Prompt and document.** Give the AI a role, task, output, and context. Follow the assignment’s instructions for documenting AI use.
 
-[Open the GenAI slides for prompt examples and documentation guidance](genai-slides.pdf)
+- [GenAI slides (PDF)](genai-slides.pdf)
+- [Georgia Tech Transformer Explainer](https://poloclub.github.io/transformer-explainer/)
+- [Google’s Introduction to Large Language Models](https://developers.google.com/machine-learning/crash-course/llm#what-is-a-language-model)
 
 ::: {.notes}
 Open the course lead's deck for the examples you want to show, including coding prompts, study questions, and the possum analysis. When documentation is required, point to the example that records the tool, what the cadet provided, what it returned, what the cadet changed, and the transcript link.
@@ -96,7 +98,8 @@ Open the course lead's deck for the examples you want to show, including coding 
 
 > Using the course letter, explain what cadets should do to prepare for class. Keep it to two bullets and cite the passage that supports each point.
 
-**Discuss aloud.** What is supported by the source? What would you clarify or change?
+- Which parts of the answer does the course letter support?
+- What would you clarify or change?
 
 ::: {.notes}
 Project the notebook and enter the prompt from your computer. Open a cited passage and compare it with the response. Ask students to respond aloud. Use the course schedule to confirm the specific preparation for Lesson 2. If the notebook is unavailable, project the course schedule and talk through how you would verify an AI answer against it.
