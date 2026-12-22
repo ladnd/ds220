@@ -1,0 +1,115 @@
+---
+title: "Introduction to DS220"
+subtitle: "Lesson 1"
+format: 
+  revealjs:
+    width: 1280
+    height: 720
+    theme: [default, ../style.scss]
+    chalkboard: 
+      buttons: true
+    slide-number: true
+    logo: ../usafa.svg
+    header: Data Science 220
+    progress: false
+    controlsLayout: 'edges'
+    controls: true
+---
+
+## What Is DS220 About?
+
+**Use data to make decisions and explain the evidence behind them.**
+
+1. **Probability Models** — describe uncertainty and consider where data come from.
+2. **Understanding Data** — summarize, visualize, and describe what is typical or unusual.
+3. **Statistical Inference** — draw conclusions and communicate uncertainty.
+4. **Linear Regression and the Central Limit Theorem** — connect prediction and uncertainty to statistical models.
+
+[Course Schedule and Four Blocks](https://ds-usafa.github.io/DS220_course_website/schedule.html#block-1-probability-models)
+
+::: {.notes}
+Optional opener if time allows. Open the Getting Started section of your local Lesson 1 NTI. Ask cadets to call out words for the Mad Libs icebreaker, then enter the words and project the result. Keep the opener to five minutes.
+
+Explain that guided examples in R and simulation will help build statistical intuition. Connect the four blocks to the learning goals in the course letter, including communicating results and the connection between linear regression and machine learning.
+:::
+
+## Course Website and Teams
+
+- [Course Schedule](https://ds-usafa.github.io/DS220_course_website/schedule.html) — readings, notebook links, and graded events.
+- [DS220 Course Letter](https://usafa0.sharepoint.com/:b:/r/sites/DS220-Fall2026/Shared%20Documents/General/Course%20Admin/DS220%20Fall%202026%20Course%20Materials%2003Aug2026.pdf?d=we097ed7f481942a09614244a0f726cc3&csf=1&web=1&e=l6Ebjq) — read on your own for course policies and learning goals.
+- **Teams, General channel** — Class Absence Tracker and GR Absence Tracker.
+
+::: {.notes}
+Open the course website and show where the textbook links and Lesson 2 reading guide live. Switch to Teams and point out the absence tracker tabs. If time allows, point out the Fall 2026 Class Work project in Posit Cloud, where cadets can find the GenAI slides again.
+:::
+
+## Grading and Proficiency Levels {.smaller}
+
+::: {.columns}
+
+::: {.column}
+DS220 uses standards-based grading to assess proficiency on the Core Competencies.
+
+- **EQ** — Understands the material deeply enough to 
+teach it to others.
+- **Q1** — Apply and interpret the concept independently and correctly.
+- **Q2** — apply and interpret the concept independently most of the time, with minor gaps in justification.
+- **Q3** — show partial understanding with gaps that limit reliable application.
+
+[Course Letter](https://usafa0.sharepoint.com/:b:/r/sites/DS220-Fall2026/Shared%20Documents/General/Course%20Admin/DS220%20Fall%202026%20Course%20Materials%2003Aug2026.pdf?d=we097ed7f481942a09614244a0f726cc3&csf=1&web=1&e=l6Ebjq)
+:::
+
+::: {.column}
+
+AFMAN 11-202V2 ***Aircrew Standardization and Evaluation Program***
+
+- **EQ** - Demonstrated exceptional skill and knowledge throughout 
+the evaluation.
+- **Q1** - Demonstrated desired performance within tolerances specified in the criteria. 
+- **Q2** - Demonstrated the ability to perform duties safely; however, additional training is required.
+- **Q3** - Demonstrated an unacceptable level of safety, or fails to meet acceptable performance.
+
+[AFMAN11-202V2](https://static.e-publishing.af.mil/production/1/af_a3/publication/afman11-202v2/afman11-202v2.pdf)
+
+:::
+:::
+
+::: {.notes}
+Briefly introduce the levels and open the course letter for grading details. Level summaries are based on the Medal Descriptions in the Lesson 22 NTI.
+:::
+
+## GenAI in DS220
+
+- Language models generate text by predicting the next token. Check claims against the source and test any R code you use.
+- Use AI for reading-guide feedback, study questions, and help understanding R. Bring your own plan or explanation.
+- Give prompts a **role, task, output, and context**. Follow the assignment’s instructions for documenting AI use.
+
+Find the GenAI slides and prompt examples in the Fall 2026 Class Work project on Posit Cloud.
+
+::: {.notes}
+Open the course lead's deck for the examples you want to show, including coding prompts, study questions, and the possum analysis. When documentation is required, point to the example that records the tool, what the cadet provided, what it returned, what the cadet changed, and the transcript link.
+:::
+
+## Live Demo: Check an AI Answer
+
+[Open the Lesson 1 Practice Notebook](https://notebook.google.com/notebook/6a7fdd3b-38a3-48c7-91df-5603bfd2a629)
+
+> Using the course letter, explain what cadets should do to prepare for class. Keep it to two bullets and cite the passage that supports each point.
+
+**Discuss aloud.** What is supported by the source? What would you clarify or change?
+
+::: {.notes}
+Project the notebook and enter the prompt from your computer. Open a cited passage and compare it with the response. Ask students to respond aloud. Use the course schedule to confirm the specific preparation for Lesson 2. If the notebook is unavailable, project the course schedule and talk through how you would verify an AI answer against it.
+:::
+
+## Before Lesson 2
+
+- Read *OpenIntro Statistics*, Section 3.1, **Defining Probability**.
+- Open the Lesson 2 reading guide from the schedule and submit it on Gradescope by **0730 on your lesson day**.
+- You can now start the Lesson 1 questions on the HW1 Concept Check.
+
+[Open Block 1 on the Course Schedule](https://ds-usafa.github.io/DS220_course_website/schedule.html#block-1-probability-models)
+
+::: {.notes}
+Preview the course rhythm. Complete the reading and guide before class, work through examples and ask questions during class, then finish the Concept Check and Core Competencies work. Leave time for verbal introductions if desired. The NTI also provides an academic integrity discussion that can carry into Lesson 2.
+:::

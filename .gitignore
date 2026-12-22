@@ -1,0 +1,10 @@
+/NTIs/
+/.quarto/
+/template/
+
+# Local documentation and agent configuration
+/README.md
+AGENTS.md
+AGENTS.override.md
+.agents/
+.codex/
