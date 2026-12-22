@@ -80,11 +80,11 @@ Briefly introduce the levels and open the course letter for grading details. Lev
 
 ## GenAI in DS220
 
-- Language models generate text by predicting the next token. Check claims against the source and test any R code you use.
-- Use AI for reading-guide feedback, study questions, and help understanding R. Bring your own plan or explanation.
-- Give prompts a **role, task, output, and context**. Follow the assignment’s instructions for documenting AI use.
+- **Understand the tool.** Language models generate text by predicting the next token. Verify claims against the source and test any R code you use.
+- **Use it to learn.** Bring your own explanation or plan. Ask for reading feedback, practice questions, or help interpreting R output.
+- **Prompt and document.** Give the AI a role, task, output, and context. Follow the assignment’s instructions for documenting AI use.
 
-Find the GenAI slides and prompt examples in the Fall 2026 Class Work project on Posit Cloud.
+[Open the GenAI slides for prompt examples and documentation guidance](genai-slides.pdf)
 
 ::: {.notes}
 Open the course lead's deck for the examples you want to show, including coding prompts, study questions, and the possum analysis. When documentation is required, point to the example that records the tool, what the cadet provided, what it returned, what the cadet changed, and the transcript link.
