@@ -81,12 +81,12 @@ Briefly introduce the levels and open the course letter for grading details. Lev
 ## GenAI in DS220 {.smaller}
 
 - **Understand the tool.** Language models generate text by predicting the next token. Verify claims against the source and test any R code you use.
+    - [Georgia Tech Transformer Explainer](https://poloclub.github.io/transformer-explainer/)
+    - [Google’s Introduction to Large Language Models](https://developers.google.com/machine-learning/crash-course/llm#what-is-a-language-model)
 - **Use it to learn.** Bring your own explanation or plan. Ask for reading feedback, practice questions, or help interpreting R output.
 - **Prompt and document.** Give the AI a role, task, output, and context. Follow the assignment’s instructions for documenting AI use.
 
 - [GenAI slides (PDF)](genai-slides.pdf)
-- [Georgia Tech Transformer Explainer](https://poloclub.github.io/transformer-explainer/)
-- [Google’s Introduction to Large Language Models](https://developers.google.com/machine-learning/crash-course/llm#what-is-a-language-model)
 
 ::: {.notes}
 Open the course lead's deck for the examples you want to show, including coding prompts, study questions, and the possum analysis. When documentation is required, point to the example that records the tool, what the cadet provided, what it returned, what the cadet changed, and the transcript link.
